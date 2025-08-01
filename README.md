@@ -1,5 +1,5 @@
 # 💫 About Me:
-A Full stack developer! Python, MERN
+A full-stack developer, trainer! Python, MERN
 
 
 ## 🌐 Socials:
