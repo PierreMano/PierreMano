@@ -103,19 +103,13 @@ class PierreMano:
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=PierreMano&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PierreMano&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
+<br/>
+
 <img src="https://streak-stats.demolab.com?user=PierreMano&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PierreMano&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+<br/><br/>
 
-</div>
-
----
-
-## <img src="https://api.iconify.design/lucide/trophy.svg?color=%2324c6dc" width="26" height="26" align="top" alt="" /> Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PierreMano&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
+<img src="https://ghchart.rshah.org/24c6dc/PierreMano" alt="Contribution heatmap" width="90%" />
 
 </div>
 
